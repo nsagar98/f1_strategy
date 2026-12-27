@@ -1,70 +1,33 @@
+import logging
 
-import requests
-import pandas as pd
-from pathlib import Path
-import time
+from f1_strategy.config import YEARS
+from f1_strategy.pipeline import RacePipeline
 
-BASE_URL = "https://api.openf1.org/v1"
-DATA_DIR = Path("data/raw/2024_bahrain")
-
-DATA_DIR.mkdir(parents=True, exist_ok=True)
-
-
-def fetch_data(endpoint, params):
-    response = requests.get(
-        f"{BASE_URL}/{endpoint}",
-        params=params,
-        timeout=60
-    )
-
-    response.raise_for_status()
-
-    return pd.DataFrame(response.json())
-
-
-sessions = fetch_data(
-    "sessions",
-    {
-        "year": 2024,
-        "country_name": "Bahrain",
-        "session_name": "Race"
-    }
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)s | %(message)s"
 )
 
-if sessions.empty:
-    raise ValueError("No matching race session found")
 
-session_key = int(sessions.iloc[0]["session_key"])
+def main():
 
-print("Session key:", session_key)
+    pipeline = RacePipeline()
 
-sessions.to_csv(DATA_DIR / "sessions.csv", index=False)
+    df = pipeline.run(
+    years=YEARS
+)
 
-endpoints = [
-    "drivers",
-    "laps",
-    "stints",
-    "pit",
-    "weather",
-    "race_control"
-]
+    print("\nDataset shape:", df.shape)
 
-for endpoint in endpoints:
-    time.sleep(2.1)
+    print("\nNumber of races:")
+    print(df["session_key"].nunique())
 
-    print(f"\nFetching {endpoint}...")
+    print("\nRecords per circuit:")
+    print(df.groupby("circuit").size())
 
-    df = fetch_data(
-        endpoint,
-        {"session_key": session_key}
-    )
+    print("\nDataset preview:")
+    print(df.head())
 
-    df.to_csv(
-        DATA_DIR / f"{endpoint}.csv",
-        index=False
-    )
 
-    print(f"Records: {len(df)}")
-    print(f"Columns: {len(df.columns)}")
-
-print("\nData extraction completed successfully")
+if __name__ == "__main__":
+    main()
