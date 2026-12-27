@@ -1,0 +1,64 @@
+Feature,Importance
+numerical__previous_lap_time,0.24681234
+categorical__circuit_Shanghai,0.15751462
+numerical__rolling_avg_3,0.11434356
+categorical__circuit_Baku,0.059871063
+categorical__circuit_Zandvoort,0.05845414
+categorical__circuit_Spa-Francorchamps,0.03738722
+categorical__circuit_Suzuka,0.029947994
+categorical__circuit_Jeddah,0.02874494
+categorical__circuit_Miami,0.02376587
+numerical__track_temperature,0.022784064
+categorical__circuit_Silverstone,0.020294607
+categorical__circuit_Spielberg,0.018771544
+numerical__air_temperature,0.018708646
+numerical__humidity,0.0146862315
+numerical__lap_number,0.014397217
+categorical__circuit_Catalunya,0.013750641
+categorical__circuit_Monte Carlo,0.011593097
+numerical__wind_speed,0.010684513
+categorical__circuit_Montreal,0.009817861
+numerical__tyre_age,0.009707236
+numerical__tyre_age_squared,0.009100392
+categorical__circuit_Melbourne,0.008004269
+categorical__name_acronym_NOR,0.0074574095
+categorical__circuit_Imola,0.0050089643
+numerical__rainfall,0.0048476257
+categorical__name_acronym_ZHO,0.00468644
+categorical__team_name_McLaren,0.0028814655
+categorical__name_acronym_MAG,0.0026952566
+categorical__compound_SOFT,0.002675877
+categorical__team_name_Kick Sauber,0.0017756579
+categorical__name_acronym_ALB,0.0017275233
+categorical__name_acronym_RIC,0.001609134
+categorical__name_acronym_STR,0.001599929
+categorical__name_acronym_PER,0.0015912516
+categorical__team_name_Red Bull Racing,0.0015343614
+categorical__compound_HARD,0.0014505334
+categorical__team_name_Alpine,0.0012754031
+categorical__name_acronym_LEC,0.0012418418
+categorical__circuit_Singapore,0.0011969025
+categorical__name_acronym_VER,0.0011865601
+categorical__compound_MEDIUM,0.0011063509
+categorical__team_name_Williams,0.0010693541
+categorical__name_acronym_RUS,0.0010507866
+categorical__name_acronym_PIA,0.0010411975
+categorical__team_name_Mercedes,0.001020825
+categorical__circuit_Monza,0.0009532504
+categorical__name_acronym_SAR,0.0008252678
+categorical__team_name_Haas F1 Team,0.0008195868
+categorical__name_acronym_TSU,0.0007277078
+categorical__circuit_Hungaroring,0.0006944802
+categorical__name_acronym_HAM,0.0006293112
+categorical__name_acronym_GAS,0.0006255018
+categorical__team_name_RB,0.00058498443
+categorical__name_acronym_OCO,0.0005524941
+categorical__team_name_Ferrari,0.00054022484
+categorical__team_name_Aston Martin,0.0004148882
+categorical__circuit_Sakhir,0.00040479214
+categorical__name_acronym_ALO,0.0003978988
+categorical__name_acronym_BOT,0.0003164591
+categorical__name_acronym_SAI,0.0002387774
+categorical__name_acronym_HUL,0.00020274363
+categorical__name_acronym_BEA,0.00018102858
+categorical__name_acronym_COL,1.7856053e-05
