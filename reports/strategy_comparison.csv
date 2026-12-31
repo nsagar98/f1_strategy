@@ -1,0 +1,5 @@
+strategy,total_laps,total_race_time,average_pace,pit_stops,total_pit_loss,unsupported_laps,gap_to_fastest
+One Stop - Medium Hard,57,5504.701278686523,96.18774173134251,1,22.0,28,0.0
+One Stop - Hard Medium,57,5508.519401550293,96.2547263429876,1,22.0,28,3.8181228637695312
+Two Stop - Soft Medium Hard,57,5520.820938110352,96.08457786158512,2,44.0,22,16.119659423828125
+Two Stop - Soft Hard Soft,57,5521.984733581543,96.10499532599198,2,44.0,0,17.28345489501953

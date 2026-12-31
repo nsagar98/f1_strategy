@@ -1,0 +1,5 @@
+strategy,normal_time,safety_car_time,pit_loss_saved
+One Stop - Medium Hard,5504.701278686523,5624.701278686523,0.0
+Two Stop - Soft Medium Hard,5520.820938110352,5628.820938110352,12.0
+Two Stop - Soft Hard Soft,5521.984733581543,5629.984733581543,12.0
+One Stop - Hard Medium,5508.519401550293,5628.519401550293,0.0
